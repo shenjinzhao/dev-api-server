@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    # 连接 device_db，关闭 SSL，时区上海
+    url: jdbc:mysql://127.0.0.1:3306/device_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=utf8
+    # 数据库用户
+    username: root
+    # 换成你自己的密码，有特殊字符就整个用引号包起来
+    password: ${DB_PASSWORD}
